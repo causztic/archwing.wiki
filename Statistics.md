@@ -1,0 +1,1 @@
+Here are the gas costs for every method in the contracts.
