@@ -13,7 +13,8 @@ We expect the user to consistently poll for ticket updates using the refresh but
 * Future flights that are delayed or cancelled can be added, but will not be able to purchase insurance.
 
 ## UserInfo.sol
-This contract keeps track of every user's loyalty points and the insurances they have bought. We implement a simple buy/claim mechanism for insurances:
+This contract keeps track of every user's loyalty points and the insurances they have bought. It is constructed with an initial seed fund to pay for insurances. It also has a function for the owner to pass in extra money. Ideally we should also have a function that allows withdrawal of funds within limits (as long there is enough inside to pay for insurances)
+We implement a simple buy/claim mechanism for insurances:
 
 * Users have to initiate a payout.
 * Users will be blocked from purchasing insurance if the contract does not have enough funds to pay them.
