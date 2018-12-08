@@ -16,12 +16,14 @@ We expect the user to consistently poll for ticket updates using the refresh but
 This contract keeps track of every user's loyalty points and the insurances they have bought. We implement a simple buy/claim mechanism for insurances:
 
 * Users have to initiate a payout.
+* Users will be blocked from purchasing insurance if the contract does not have enough funds to pay them.
 * Multiple accounts can buy insurances for the same booking provided that the flight has not departed yet.
 * Users cannot buy insurance for flights that are cancelled or delayed beforehand.
 * Users will need to update the statuses of the respective fights on their own by calling **checkFlightDetails** before claiming any insurance payouts.
+* Users that have 
 * Users have to maintain the freshness of flight status before buying insurance. This means that the tickets that have already registered beforehand in their accounts have to be within 30 minutes of the transaction for the insurance purchase to succeed. This prevents people from registering large number of tickets, waiting for any to be delayed/cancelled and immediately purchasing insurances for them (the status stored in the system would be stale and still "vaild"), querying to update the status, and cashing out.
 * Balance will be transferred over to a holding map instead of a direct transfer to prevent against attacks.
-* Balance payouts have to initiated by the users. It will be drained before transferring to prevent re-entrancy attacks.
+* Balance payouts have to initiated by the users. It will be drained before transferring to prevent re-entrancy attacks. We noted that withdrawing balance will incur a cost of SGD 0.01 as of 8/12/2018. The payout does not include this gas cost unfortunately.
 
 ## ConversionRate.sol
 This contract maintains the conversion rate the DApp will be using. It uses Oraclize (again) to query an external API for the current conversion rate to SGD. It is updated on initial deploy, and it keep tracks of the last updated time. Ideally, the company would update the price regularly on virtue of being honest, but we know that the company would update it only when the price goes up. As a stopgap, users can also opt to update the prices themselves by calling the method **updateConversionToSGD**, or just noting the lastUpdated time themselves and opt to not purchase any insurances from the company.
