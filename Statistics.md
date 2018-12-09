@@ -1,4 +1,4 @@
-Here are the gas costs for relevant methods in the contracts. 
+Here are the gas costs for relevant methods in the contracts. The `__callback` here is the Oraclize query's callback.
 
 Note: Some functions store mapping from user address to data. Calling these functions the first time will create the necessary mapping. After the initial mapping creation, calling the functions again with same address usually takes lower gas, which will be indicated inside brackets here.
 
