@@ -1,17 +1,18 @@
 Here are the gas costs for relevant methods in the contracts. 
 
 # UserInfo.sol
-* constructor
+* deployment
 * createUser
 * buyInsurance
 * claimInsurance
 * claimPayouts
 
 # FlightValidity.sol
-* constructor
+* deployment
 * __callback
 * checkFlightDetails
 
 # ConversionRate.sol
+* deployment: 1400295
 * __callback
 * updateConversionToSGD
