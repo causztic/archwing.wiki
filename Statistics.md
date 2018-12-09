@@ -8,11 +8,11 @@ Here are the gas costs for relevant methods in the contracts.
 * claimPayouts
 
 # FlightValidity.sol
-* deployment: 3552767
-* __callback: 210723
-* checkFlightDetails: 242873 + oraclize_gas_fee
+* deployment: 3468k
+* __callback: 209.9k
+* checkFlightDetails: 234.2k
 
 # ConversionRate.sol
-* deployment: 1400295
-* __callback: 49812
-* updateConversionToSGD: 79812
+* deployment: 1400k
+* __callback: 49.7k
+* updateConversionToSGD: 79.8k
