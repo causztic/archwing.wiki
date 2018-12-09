@@ -1,4 +1,4 @@
-Here are the gas costs for every method in the contracts.
+Here are the gas costs for relevant methods in the contracts. 
 
 # UserInfo.sol
 * constructor
