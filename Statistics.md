@@ -14,5 +14,5 @@ Here are the gas costs for relevant methods in the contracts.
 
 # ConversionRate.sol
 * deployment: 1400295
-* __callback
-* updateConversionToSGD
+* __callback: 49812
+* updateConversionToSGD: 79812
