@@ -12,7 +12,7 @@ We currently use a mock endpoint at [archwing-bookings](archwing-bookings.heroku
 We expect the user to consistently poll for ticket updates using the refresh button on the website, or call the contract directly from their clients. Here are some rules we set:
 
 * Only future flights can be added. (a.k.a flights that have not departed yet)
-* Future flights that are delayed or cancelled can be added, but will not be able to purchase insurance. The ability to add these flights are mostly due to the limitations of API at archwing-bookings](archwing-bookings.herokuapp.com).
+* Future flights that are delayed or cancelled can be added, but will not be able to purchase insurance. The ability to add these flights are mostly due to the limitations of API at [archwing-bookings](archwing-bookings.herokuapp.com).
 
 ## UserInfo.sol
 This contract keeps track of every user's loyalty points (we call them AWPoints) and the insurances they have bought. It is constructed with an initial seed fund to pay for insurances. It also has a function for the owner to pass in extra money. Ideally we should also have a function that allows withdrawal of funds within limits (as long there is enough inside to pay for insurances)
